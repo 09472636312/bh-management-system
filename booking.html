@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Room</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="sidebar">
+    <h2>Tenant Portal</h2>
+    <a href="user-dashboard.html">
+        🏠 Dashboard
+    </a>
+</div>
+<div class="main-content">
+
+    <h1>Room Booking</h1>
+
+    <div class="card">
+
+        <h2>Book a Room</h2>
+
+        <form id="bookingForm">
+
+            <label>
+                Select Room
+            </label>
+
+            <select
+            id="roomSelect"
+            required>
+
+                <option value="">
+                    Select Room
+                </option>
+
+            </select>
+
+            <label>
+                Check-In Date
+            </label>
+
+            <input
+            type="date"
+            id="bookingDate"
+            required>
+
+            <label>
+                Number of Months
+            </label>
+
+            <input
+            type="number"
+            id="months"
+            min="1"
+            value="1"
+            required>
+
+            <label>
+                Additional Notes
+            </label>
+
+            <textarea
+            id="notes"
+            rows="4"
+            placeholder="Optional notes">
+            </textarea>
+
+            <button type="submit">
+                Submit Booking
+            </button>
+
+        </form>
+
+    </div>
+
+    <br>
+
+    <div class="card">
+
+        <h2>Available Rooms</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Room</th>
+                    <th>Type</th>
+                    <th>Price</th>
+                    <th>Status</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="roomsTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="js/logger.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/booking.js"></script>
+
+
+</body>
+</html>
