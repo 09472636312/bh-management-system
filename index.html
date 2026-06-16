@@ -1,70 +1,300 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Aida's Boarding House</title>
 
 <link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
 </head>
+
 <body>
 
-<header>
+<div class="landing-container">
 
-<h1>Aida's Boarding House</h1>
+<header class="header">
 
-<nav>
+    <div class="logo">
 
-<a href="index.html">Home</a>
-<a href="login.html">Login</a>
-<a href="register.html">Register</a>
+        <h1>
+            🏠 Aida's Boarding House
+        </h1>
 
-</nav>
+    </div>
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="#rooms">
+            Rooms
+        </a>
+
+        <a href="#about">
+            About
+        </a>
+
+        <a href="#contact">
+            Contact
+        </a>
+
+        <a href="login.html" class="nav-btn">
+            Login
+        </a>
+
+        <a href="register.html" class="nav-btn register">
+            Register
+        </a>
+
+    </nav>
 
 </header>
 
 <section class="hero">
 
-<h2>Affordable and Comfortable Rooms</h2>
+    <div class="hero-content">
 
-<p>
-Book your room online today.
-</p>
+        <h1>
+            Find Your Perfect Home Away From Home
+        </h1>
 
-<a href="register.html" class="btn">
-Book Now
-</a>
+        <p>
+            Affordable, secure, and comfortable boarding rooms
+            for students and working professionals.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="register.html" class="btn">
+                Book Now
+            </a>
+
+            <a href="#rooms" class="btn btn-secondary">
+                View Rooms
+            </a>
+
+        </div>
+
+    </div>
 
 </section>
 
-<section>
+<section class="features">
 
-<h2>Available Rooms</h2>
+    <h2>
+        Why Choose Us?
+    </h2>
 
-<div class="room-container">
+    <div class="feature-container">
 
-<div class="room-card">
-<h3>Single Room</h3>
-<p>₱2,500 / Month</p>
-</div>
+        <div class="feature-card">
 
-<div class="room-card">
-<h3>Double Room</h3>
-<p>₱4,000 / Month</p>
-</div>
+            <i class="fas fa-shield-alt fa-3x"></i>
 
-<div class="room-card">
-<h3>Bed Spacer</h3>
-<p>₱1,500 / Month</p>
-</div>
+            <h3>
+                Safe & Secure
+            </h3>
 
-</div>
+            <p>
+                24/7 security monitoring and safe environment.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fas fa-wifi fa-3x"></i>
+
+            <h3>
+                Free WiFi
+            </h3>
+
+            <p>
+                Fast and reliable internet connection.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fas fa-bed fa-3x"></i>
+
+            <h3>
+                Comfortable Rooms
+            </h3>
+
+            <p>
+                Clean and fully furnished rooms.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <i class="fas fa-map-marker-alt fa-3x"></i>
+
+            <h3>
+                Prime Location
+            </h3>
+
+            <p>
+                Near schools, markets and transportation hubs.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="rooms">
+
+    <h2>
+        Available Rooms
+    </h2>
+        <div class="room-card">
+
+            <h3>
+                Double Room
+            </h3>
+
+            <p>
+                Perfect for two occupants.
+            </p>
+
+            <h4>
+                ₱2,500 / Month
+            </h4>
+
+            <a href="register.html" class="btn">
+                Reserve Now
+            </a>
+
+        </div>
+
+        <div class="room-card">
+
+            <h3>
+                Bed Spacer
+            </h3>
+
+            <p>
+                Budget-friendly accommodation.
+            </p>
+
+            <h4>
+                ₱2,000 / Month
+            </h4>
+
+            <a href="register.html" class="btn">
+                Reserve Now
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="stat-card">
+
+        <h2>
+            100+
+        </h2>
+
+        <p>
+            Happy Tenants
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h2>
+            18
+        </h2>
+
+        <p>
+            Available Rooms
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h2>
+            20+
+        </h2>
+
+        <p>
+            Years of Service
+        </p>
+
+    </div>
+
+</section>
+
+<section id="about" class="about">
+
+    <h2>
+        About Aida's Boarding House
+    </h2>
+
+    <p>
+
+        Aida's Boarding House provides affordable,
+        clean, secure, and comfortable accommodations
+        for students and professionals. We are committed
+        to providing a peaceful and friendly environment
+        where tenants can focus on their studies and work.
+
+    </p>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2>
+        Contact Us
+    </h2>
+
+    <p>
+        📍 Magdalo st lapaz Iloilo, Philippines
+    </p>
+
+    <p>
+        📞 0947-267-XXXX
+    </p>
+
+    <p>
+        📧 aidasboardinghouse@gmail.com
+    </p>
 
 </section>
 
 <footer>
-<p>© 2026 Aida's Boarding House</p>
+
+    <p>
+        © 2026 Aida's Boarding House.
+        All Rights Reserved.
+    </p>
+
 </footer>
 
+</div>
+
 </body>
+
 </html>
+```

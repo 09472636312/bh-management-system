@@ -1,53 +1,118 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
 
-<title>Register</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register | Aida's Boarding House</title>
+
+<link rel="stylesheet" href="css/style.css">
 
 <link rel="stylesheet"
-href="css/style.css">
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 </head>
 
 <body>
 
-<div class="form-box">
+<div class="auth-container">
 
-<h2>Register</h2>
+    <div class="auth-card">
 
-<form id="registerForm">
+        <div class="auth-header">
 
-<input
-type="text"
-id="fullname"
-placeholder="Full Name"
-required>
+            <h1>
+                🏠 Aida's Boarding House
+            </h1>
 
-<input
-type="text"
-id="username"
-placeholder="Username"
-required>
+            <p>
+                Create your tenant account
+            </p>
 
-<input
-type="password"
-id="password"
-placeholder="Password"
-required>
+        </div>
 
-<button type="submit">
-Register
-</button>
+        <form id="registerForm">
 
-</form>
+            <div class="input-group">
 
-<a href="login.html">
-Already have account?
-</a>
+                <label>
+                    Full Name
+                </label>
+
+                <input
+                type="text"
+                id="fullname"
+                placeholder="Enter Full Name"
+                required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>
+                    Username
+                </label>
+
+                <input
+                type="text"
+                id="username"
+                placeholder="Enter Username"
+                required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>
+                    Password
+                </label>
+
+                <input
+                type="password"
+                id="password"
+                placeholder="Enter Password"
+                required>
+
+            </div>
+
+            <button
+            type="submit"
+            class="btn-auth">
+
+                <i class="fas fa-user-plus"></i>
+                Register
+
+            </button>
+
+        </form>
+
+        <div class="auth-footer">
+
+            <p>
+                Already have an account?
+            </p>
+
+            <a href="login.html">
+                Login Here
+            </a>
+
+            <br><br>
+
+            <a href="index.html">
+                ← Back to Home
+            </a>
+
+        </div>
+
+    </div>
 
 </div>
 
 <script src="js/auth.js"></script>
 
 </body>
+
 </html>
+```

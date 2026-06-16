@@ -436,3 +436,178 @@ border-radius:10px;
 .sidebar::-webkit-scrollbar-thumb:hover{
 background:linear-gradient(#2980b9,#27ae60);
 }
+/* LANDING PAGE CONTAINER */
+
+.landing-container{
+    max-width: 1400px;
+    margin: 30px auto;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+/* PAGE BACKGROUND */
+
+body{
+    background: #f4f7fc;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #1e3a8a;
+}
+
+.header h1{
+    color: white;
+    margin: 0;
+}
+
+.header nav{
+    display: flex;
+    gap: 15px;
+}
+
+.header nav a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.header nav a:hover{
+    background: rgba(255,255,255,0.2);
+}
+
+/* HERO */
+
+.hero{
+    text-align: center;
+    padding: 100px 30px;
+}
+
+.hero-content{
+    max-width: 800px;
+    margin: auto;
+}
+
+.hero h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p{
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* SECTIONS */
+
+.features,
+#rooms,
+.about,
+.stats,
+.contact{
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.features h2,
+#rooms h2,
+.about h2,
+.contact h2{
+    margin-bottom: 30px;
+}
+
+/* CARDS */
+
+.feature-container,
+.room-container,
+.stats{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.feature-card,
+.room-card,
+.stat-card{
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    width: 280px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.feature-card:hover,
+.room-card:hover,
+.stat-card:hover{
+    transform: translateY(-5px);
+}
+
+/* BUTTONS */
+
+.btn{
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+.btn:hover{
+    background: #1d4ed8;
+}
+
+.btn-secondary{
+    background: #64748b;
+}
+
+.btn-secondary:hover{
+    background: #475569;
+}
+
+/* FOOTER */
+
+footer{
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.header{
+    flex-direction: column;
+    gap: 15px;
+}
+
+.header nav{
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.hero h1{
+    font-size: 2rem;
+}
+
+.landing-container{
+    margin: 0;
+    border-radius: 0;
+}
+
+}
